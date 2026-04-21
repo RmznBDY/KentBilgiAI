@@ -1,0 +1,14 @@
+{
+  "name": "kentbilgiAI",
+  "version": "1.0.0",
+  "description": "AI-powered City Information Chatbot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["chatbot", "ai", "city", "information"],
+  "author": "RmznBDY",
+  "license": "MIT",
+  "dependencies": {}
+}

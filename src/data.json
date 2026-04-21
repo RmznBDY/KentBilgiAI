@@ -1,0 +1,34 @@
+{
+  "cities": [
+    {
+      "name": "İstanbul",
+      "population": "15500000",
+      "region": "Marmara",
+      "description": "Türkiye'nin en büyük şehri, tarihi ve kültürel zenginliği ile ünlüdür."
+    },
+    {
+      "name": "Ankara",
+      "population": "5500000",
+      "region": "İç Anadolu",
+      "description": "Türkiye'nin başkenti, siyasi ve idari merkezi."
+    },
+    {
+      "name": "İzmir",
+      "population": "4300000",
+      "region": "Ege",
+      "description": "Batı Türkiye'nin önemli liman şehri, turizm merkezi."
+    },
+    {
+      "name": "Bursa",
+      "population": "3100000",
+      "region": "Marmara",
+      "description": "Osmanlı İmparatorluğu'nun ilk başkenti, ipek üretim merkezi."
+    },
+    {
+      "name": "Antalya",
+      "population": "2600000",
+      "region": "Akdeniz",
+      "description": "Türkiye'nin önemli turizm destinasyonu, güzel plajları ile ünlüdür."
+    }
+  ]
+}
